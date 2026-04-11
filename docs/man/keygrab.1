@@ -1,0 +1,38 @@
+.TH KEYGRAB 1 keygrab\-0.1
+
+.SH NAME
+keygrab \- Grab the keyboard and pass key events to a handler command
+
+.SH SYNOPSIS
+.B keygrab
+.RB [\fIoptions\fP]
+
+.SH DESCRIPTION
+Keygrab is a key grabber for X11. It grabs all keyboard events and passes
+them to the handler command that was specified on the command line.
+.P
+
+.SH OPTIONS
+.TP
+.B \-h, \-\-help
+prints a help text to standard output.
+
+.TP
+.B \-c, \-\-command <cmd>
+The command to pass events to
+
+.TP
+.B \-t, \-\-trigger <key>
+Keyboard shortcut to activate/deactivate keygrab
+
+.TP
+.B \-q, \-\-quiet
+Be more quiet
+
+.TP
+.B \-v, \-\-verbose
+Be more verbose
+
+
+.SH AUTHORS
+.B Matthias Kruk
