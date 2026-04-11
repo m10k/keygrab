@@ -1,0 +1,15 @@
+Source: keygrab
+Priority: optional
+Maintainer: Matthias Kruk <m@m10k.eu>
+Build-Depends: debhelper (>= 9), make, coreutils, gcc, libx11-dev
+Standards-Version: 3.9.8
+Section: x11
+Homepage: https://github.com/m10k/keygrab
+
+Package: keygrab
+Section: x11
+Architecture: any
+Depends: libc6, libx11-6, ${shlibs:Depends}
+Description: A simple key grabber for X11
+ Keygrab intercepts key events from X11 and passes them
+ to a handler command specified on the command line.
